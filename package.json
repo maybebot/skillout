@@ -1,11 +1,16 @@
 {
   "name": "skillout",
+  "packageManager": "pnpm@12.4.1",
   "type": "module",
   "version": "0.0.0",
   "description": "Control the loadout of your AI skills",
   "exports": {
     ".": "./dist/index.mjs",
     "./package.json": "./package.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maybebot/skillout.git"
   },
   "files": [
     "dist"
